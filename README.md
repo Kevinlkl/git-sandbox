@@ -1,4 +1,4 @@
 # git-sandbox
 Sandbox to practice git controls.
 This is the 3rd small change
-This is conflicting text 2.
+This is conflicting text 4.
